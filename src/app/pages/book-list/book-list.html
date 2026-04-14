@@ -1,0 +1,28 @@
+<div class="container">
+
+  <h2>📚 Mis Libros</h2>
+
+  <!-- 🔍 BUSCADOR -->
+  <div class="search-box">
+    <input 
+      [(ngModel)]="search" 
+      placeholder="Buscar libro..."
+    />
+  </div>
+
+  <!-- 📚 TARJETAS -->
+  <div class="grid">
+    <div class="card"
+         *ngFor="let book of filteredBooks"
+         [routerLink]="['/libros', book.id]">
+
+      <img [src]="'https://picsum.photos/200/300?random=' + book.id">
+
+      <h3>{{ book.title }}</h3>
+      <p>{{ book.author }}</p>
+      <p>{{ book.rating }}</p>
+
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,32 @@
+<div class="container center">
+
+  <div class="form-card">
+
+    <h2>➕ Agregar Libro</h2>
+
+    <input 
+      [(ngModel)]="title" 
+      (ngModelChange)="hasChanges = true"
+      placeholder="📖 Título"
+    />
+
+    <input 
+      [(ngModel)]="author" 
+      (ngModelChange)="hasChanges = true"
+      placeholder="✍️ Autor"
+    />
+
+    <input 
+      type="number" 
+      [(ngModel)]="rating" 
+      (ngModelChange)="hasChanges = true"
+      placeholder="⭐ Calificación (1-5)"
+    />
+
+    <button (click)="addBook()">
+      💾 Guardar Libro
+    </button>
+
+  </div>
+
+</div>

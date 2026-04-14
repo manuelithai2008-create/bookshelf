@@ -1,0 +1,15 @@
+<div class="container">
+
+  <h2>Detalle del Libro</h2>
+
+  <div class="card" *ngIf="book">
+
+    <h3>{{ book.title }}</h3>
+    <p>Autor: {{ book.author }}</p>
+    <p>Rating: {{ book.rating }}</p>
+
+  </div>
+
+  <p *ngIf="!book">Libro no encontrado</p>
+
+</div>

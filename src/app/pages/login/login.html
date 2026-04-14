@@ -1,0 +1,33 @@
+<div class="container">
+
+  <form (ngSubmit)="submit()">
+
+    <h2>{{ isRegister() ? 'Crear cuenta' : 'Iniciar sesión' }}</h2>
+
+   
+    <div *ngIf="isRegister()">
+      <input type="text" [(ngModel)]="name" name="name" placeholder="Nombre">
+      <input type="text" [(ngModel)]="lastname" name="lastname" placeholder="Apellido">
+      <input type="text" [(ngModel)]="cedula" name="cedula" placeholder="Cédula">
+    </div>
+
+  
+    <div *ngIf="!isRegister()">
+      <input type="text" [(ngModel)]="cedula" name="cedula" placeholder="Cédula">
+    </div>
+
+    <input type="password" [(ngModel)]="password" name="password" placeholder="Contraseña">
+
+   
+    <button type="submit">
+      {{ isRegister() ? 'Guardar' : 'Entrar' }}
+    </button>
+
+   
+    <button type="button" (click)="toggle()">
+      {{ isRegister() ? 'Iniciar sesión' : 'Crear cuenta' }}
+    </button>
+
+  </form>
+
+</div>

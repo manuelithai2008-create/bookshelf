@@ -1,1 +1,350 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8e1f4; 
+}
+
+
+nav {
+  background: #ffffffaa;
+  backdrop-filter: blur(10px);
+  padding: 15px 25px;
+  display: flex;
+  gap: 20px;
+  border-bottom: 2px solid #f3d1f4;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6a5acd;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff9aa2;
+}
+
+
+.container {
+  padding: 30px;
+  color: #444;
+  animation: fadeIn 0.8s ease-in-out;
+}
+.grid {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 80px !important; 
+}
+
+.card {
+  width: 250px !important;
+  display: block !important;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+
+button {
+  background: #ffdac1;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #ffb7b2;
+}
+
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+
+.form-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.form-card input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+
+.form-card button {
+  background: #ff9aa2;
+  color: white;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-card button:hover {
+  background: #ff6f91;
+  transform: scale(1.05);
+}
+
+
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+
+.hero-card {
+  background: linear-gradient(135deg, #ffffff, #ffe4ec);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  animation: fadeIn 0.8s ease-in-out;
+}
+.hero-card {
+  backdrop-filter: blur(10px);
+}
+
+.hero-card h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.buttons a {
+  text-decoration: none;
+  background: #ff9aa2;
+  color: white;
+  padding: 12px;
+  border-radius: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+
+.buttons a:hover {
+  background: #ff6f91;
+  transform: scale(1.05);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2f3e52;
+  padding: 15px 30px;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.links a.active {
+  background: #ff9aa2;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+
+.logout {
+  background: #ff6f91;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background: #ff3b6f;
+}
+
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0 40px 0; 
+}
+
+
+.search-box input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+
+.grid {
+  margin-top: 20px;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2f3e52;
+  padding: 15px 30px;
+}
+
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+.links {
+  display: flex;
+  gap: 15px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+
+.links a:hover {
+  background: #445a73;
+}
+
+
+.links a.active {
+  background: #ff9aa2;
+}
+
+
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+
+.logout {
+  background: #ff6f91;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background: #ff3b6f;
+}
+
+
+.user-section {
+  position: relative;
+  cursor: pointer;
+  color: white;
+}
+
+.user-icon {
+  font-size: 20px;
+}
+
+
+.dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 15px;
+  width: 180px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: fadeDropdown 0.3s ease forwards;
+}
+
+
+@keyframes fadeDropdown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
